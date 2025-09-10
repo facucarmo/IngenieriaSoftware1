@@ -1,0 +1,38 @@
+{
+"usuarios":[
+   {
+      "id": "1010111213141517",
+      "nombre": "Facundo Carmona",
+      "contacto": "facu.carmo4@gmail.com",
+      "estado": "usuario habilitado",
+      "fecha_alta": "10-09-2025",
+      "password": "secret",
+      "fecha_ultimo_ingreso": "15-10-2025",
+      "activo": true,
+      "registrado": true
+    },
+    {
+      "id": "1012111213151618",
+      "nombre": "Enzo Wetzel",
+      "contacto": "enzowetzel@gmail.com",
+      "estado": "usuario habilitado",
+      "fecha_alta": "15-03-2025",
+      "password": "secret",
+      "fecha_ultimo_ingreso": "08-07-2025",
+      "activo": true,
+      "registrado": true
+    },
+    {
+      "id": "1511121315161718",
+      "nombre": "Alberto Gomez",
+      "contacto": "alberto.gomez@email.com",
+      "estado": "registración pendiente",
+      "fecha_alta": "11-03-2025",
+      "password": "secret",
+      "fecha_ultimo_ingreso": null,
+      "activo": false,
+      "registrado": false
+    }
+  ]
+}
+
