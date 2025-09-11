@@ -1,5 +1,5 @@
 {
-"usuarios":[
+  "usuarios":[
    {
       "id": "1010111213141517",
       "nombre": "Facundo Carmona",
@@ -31,7 +31,34 @@
       "password": "secret",
       "fecha_ultimo_ingreso": null,
       "activo": false,
-      "registrado": false
+      "registrado": true
+   }
+  ],
+  
+  "tickets":[
+{
+      "id": 300999,
+      "usuario_id": "1010111213141517",
+      "descripcion": "Error al hacer un pedido",
+      "estado": "inicial",
+      "fecha_alta": "10/9/2025 14:30:00",
+      "fecha_cierre": null
+    },
+    {
+      "id": 642001,
+      "usuario_id": "1012111213151618",
+      "descripcion": "Problema con facturación",
+      "estado": "asignado (primer nivel)",
+      "fecha_alta": "11/9/2025 10:15:00",
+      "fecha_cierre": null
+    },
+    {
+      "id": 130559,
+      "usuario_id": "c1511121315161718",
+      "descripcion": "No puedo acceder a mi cuenta",
+      "estado": "asignado (segundo nivel)",
+      "fecha_alta": "12/9/2025 09:20:00",
+      "fecha_cierre": null
     }
   ]
 }
